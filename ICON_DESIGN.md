@@ -13,7 +13,7 @@
 - Kugelschreiber: Druckknopf, schlanker Schaft, seitlicher Clip, Kegelspitze mit Mine.
 - Füller: ungefülltes Rechteck oben, Feder mit Schlitz und Loch.
 - Pinsel: nach oben schlanker Stiel, Zwinge, geschwungene Borsten.
-- Textmarker (`rotate(45)` wie alle Stifte; Spitze lokal im 45°-Winkel schneiden, Korpus kompakt halten): langer Korpus mit runden oberen Ecken, zwei Querstriche als Band, symmetrisch nach innen geschwungener Kopf, schmale Spitze mit auf dem Bildschirm waagerechter Unterkante. Keine Markierlinie, nichts gefüllt. Die Ecke unten links an der Spitze ist abgerundet.
+- Textmarker (`rotate(45)` wie alle Stifte): Korpus lokal senkrecht, lang und schlank, mit runden oberen Ecken und zwei Querstrichen als Band im unteren Drittel. Der Kopf ist ein symmetrisch nach innen geschwungener Kegel, dessen Ende im 45°-Winkel geschnitten ist; diese Schnittkante liegt auf dem Bildschirm waagerecht und bildet die Unterkante der Spitze. Die rechte Kopfseite läuft tangential in die Schnittkante (kein Knick), die Ecke unten links (Kinn) ist leicht abgerundet. Keine Markierlinie, nichts gefüllt.
 
 ## Radierer (alle drei mit identischem Körper)
 - 45° schräg, abgenutzt, flache Unterkante bei y=18 von x=9 bis 12, eine Trennlinie für die Hülle.
